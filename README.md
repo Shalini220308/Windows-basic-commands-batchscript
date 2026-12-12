@@ -128,7 +128,7 @@ C:\Users\Student>
 ## Exercise 2: Advanced Batch Scripting
 ## 1. Batch file to display Hello, Name
 
-# Program(greeting.bat):
+## Program(greeting.bat):
 ```
 @echo off
 set name=John
@@ -136,14 +136,14 @@ echo Hello, %name%
 pause
 ```
 
-# OUTPUT
+## OUTPUT
 ```
 C:\Users\Student\Desktop>greeting.bat
 Hello, John
 Press any key to continue . . .
 ```
 ## 2. Batch script to check whether a number is odd or even
-# PROGRAM (odd_even.bat):
+## PROGRAM (odd_even.bat):
 
 ```
 @echo off
@@ -172,7 +172,7 @@ goto ASK
 echo Thank you!
 pause
 ```
-# OUTPUT:
+## OUTPUT:
 ```
 C:\Users\Student\Desktop>odd_even.bat
 Enter a number: 7
@@ -185,7 +185,7 @@ Thank you!
 Press any key to continue . . .
 ```
 ## 3. Batch script using FOR loop to display numbers from 1 to 5
-# PROGRAM (forloop.bat):
+## PROGRAM (forloop.bat):
 
 ```
 @echo off
@@ -196,7 +196,7 @@ for /L %%i in (1,1,5) do (
 
 pause
 ```
-# OUTPUT:
+## OUTPUT:
 ```
 C:\Users\Student\Desktop>forloop.bat
 Number: 1
@@ -207,7 +207,7 @@ Number: 5
 Press any key to continue . . .
 ```
 ## 4. Batch script to check whether sample.txt exists
-# PROGRAM (filecheck.bat):
+## PROGRAM (filecheck.bat):
 
 ```
 @echo off
@@ -220,14 +220,14 @@ if exist "%~dp0sample.txt" (
 
 pause
 ```
-# OUTPUT (if the file exists):
+## OUTPUT (if the file exists):
 
 ```
 C:\Users\Student\Desktop>filecheck.bat
 sample.txt exists.
 Press any key to continue . . .
 ```
-# OUTPUT (if the file does not exist):
+## OUTPUT (if the file does not exist):
 
 ```
 C:\Users\Student\Desktop>filecheck.bat
@@ -235,7 +235,7 @@ sample.txt does not exist.
 Press any key to continue . . .
 ```
 ## 5. Batch script to display a menu using GOTO statements
-# PROGRAM (menu.bat):
+## PROGRAM (menu.bat):
 
 ```
 @echo off
@@ -276,7 +276,7 @@ echo Goodbye!
 pause
 exit
 ```
-# OUTPUT:
+## OUTPUT:
 ```
 C:\Users\Student\Desktop>menu.bat
 ==========================
